@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CM Super Plaza - Everything You Neeed Under One Roof </title>
+    <meta name="description" content="CM Super Plaza - your supermarket in Accra for household items, drinks, food, skincare products, kids and Alduts ware, Toys, Decorations materails, Appliances,Chistmas deco, Hardware machine and everything you need under one roof.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="logo">CM Super Plaza</a>
+            <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open cart">
+            Cart <span class="badge" data-cart-count>0</span>
+        </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Fresh Stock - New Arrivals Every Week</p>
+                    <video src="super-plaza.mp4" controls autoplay muted loop playsinline style="width:100%; height:420px; object-fit:cover; border-radius:14px; display:block;"></video>
+                    <p class="lead">Shop fresh food, drinks, household items and groceries at CM Super Plaza - good prices, right here in Accra </p>
+                    <div class="hero-actions">
+                       <a href="shop.html" class="btn">Shop Now</a>            
+                       <a href="#featured" class="btn btn-ghost">See Bestsellers</a> 
+                    </div>
+                </div>
+                <div class="hero-art" aria-hidden="true">          
+                    <div class="blob b1"></div>          
+                    <div class="blob b2"></div>         
+                     <div class="blob b3"></div>
+                 </div>
+            </div>
+        </section>
+         <section class="perks">      
+            <div class="container perks-grid">        
+                <div><strong>Fresh Every Day</strong><span>Fresh food, bread and vegetables</span> </div>        
+                <div><strong>7-day returns</strong><span>Low prices for everyone</span> </div>        
+                <div><strong>Made to last</strong><span>Food, drinks household & more</span></div>      
+            </div>    
+        </section>
+
+         <section class="section section-alt">      
+            <div class="container">        
+                <div class="section-head">          
+                    <h2>Shop by category</h2>        
+                </div>        
+                <div class="category-grid" id="category-grid"></div>
+                </div> </section>
+                 <section class="section" id="about">
+                     <section class="section">
+  <div class="container">
+    <div class="section-head"><h2>Featured products</h2></div>
+    <div id="featured-grid" class="product-grid"></div>
+  </div>
+</section>
+                    <div class="container about"> 
+                        <h2>About us</h2> 
+                        <p>CM Super with one idea: to give yo everything you need in one place. We bring you fresh food, drinks, groceries and household items at good prices, right here in Accra</p> 
+                    </div> 
+                </section> 
+            </main> 
+            <footer class="site-footer"> 
+                <div class="container"> 
+                    <p>&copy; <span id="year"></span> CM Super Plaza. All rights reserved. 
+                    </p>
+                 </div> 
+                </footer>
+                <!-- Cart drawer --> 
+                 <div class="overlay" data-cart-close></div> 
+                 <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping 
+                 cart"> 
+                 <div class="cart-head"> 
+                    <h2>Your cart</h2> 
+                    <button class="icon-btn" data-cart-close aria-label="Close 
+                    cart">✕</button> 
+                </div> 
+                <ul class="cart-items" id="cart-items"></ul> 
+                <div class="cart-foot"> 
+                    <div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div> 
+                    <button class="btn btn-block" data-checkout>Checkout</button>
+                    </div> 
+                </aside>
+                <script src="js/products.js"></script>
+                <script src="js/cart.js"></script> 
+                <script src="js/home.js"></script>
+    </main>
+</body>
