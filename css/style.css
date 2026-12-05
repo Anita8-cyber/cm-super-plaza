@@ -251,4 +251,4 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.2; margin: 0 0 .5em;
                                                     @media (prefers-reduced-motion: reduce) { 
                                                         * { transition: none !important; scroll-behavior: auto !important; }
                                                     }
-.hero-art::before, .hero-art::after { display: none !important; }
+
